@@ -1,0 +1,1 @@
+function a(t){try{typeof navigator<"u"&&"vibrate"in navigator&&navigator.vibrate(t)}catch{}}const i={tap:()=>a(10),success:()=>a([12,30,12]),win:()=>a([20,40,20,40,60]),fail:()=>a(90)};export{i as h};
