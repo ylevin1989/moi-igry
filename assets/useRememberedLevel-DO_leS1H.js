@@ -1,1 +1,0 @@
-import{r as t}from"./collection-I0iXQjk8.js";const o="level";function g(s,r,l){const[n,u]=t.useState(()=>{const e=s.storage.get(o,null);return typeof e=="string"&&r.includes(e)?e:l}),a=t.useCallback(e=>{u(e),s.storage.set(o,e)},[s]);return[n,a]}export{g as u};
